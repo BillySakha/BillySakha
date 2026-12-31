@@ -1,17 +1,18 @@
 ### Hi, I'm Billy 👋
 
-Informatics student at Universitas Pasundan (Bandung, Indonesia), currently focused on backend development with Node.js and Express.
+Informatics student at Universitas Pasundan (Bandung, Indonesia), focused on backend development with Node.js, Express, and PostgreSQL.
+
+**Portfolio:** [billysakha.vercel.app](https://billysakha.vercel.app)
+
+**What I've worked on**
+- **ATKFlow**: a sales and inventory system for a stationery and photocopy shop, built as a team project at university. I led the project and handled the database and backend. The repo is private for now.
+- **[Learn-BackEnd](https://github.com/BillySakha/Learn-BackEnd)**: my Express exercises, from basic routing and middleware to CRUD with MongoDB.
 
 **Currently learning**
-- Node.js & Express.js — routing, middleware, REST APIs
-- Preparing to move into databases (PostgreSQL / MongoDB)
-
-**What I'm building**
-Small backend projects to practice API design, request/response handling, and middleware patterns — pushed here as I go.
+- Designing relational databases and writing safe transactions in PostgreSQL
+- Building REST APIs on my own, with less help from AI
 
 **Reach me**
+- [LinkedIn](https://www.linkedin.com/in/billysakha)
 - Email: billy.sakha02@gmail.com
 - Instagram: [@billysakha._](https://instagram.com/billysakha._)
-
----
-*Currently in semester 3, learning backend engineering one project at a time.*
