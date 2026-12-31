@@ -1,6 +1,6 @@
-# Hi, I'm Billy
+<img src="assets/banner.svg" alt="Billy B. Sakha, Informatics student learning backend engineering" width="100%">
 
-I'm an Informatics student at Universitas Pasundan in Bandung, Indonesia. I'm going deep into backend: how a request travels, how data is stored, and what happens when a step fails.
+Hi, I'm Billy, an Informatics student at Universitas Pasundan in Bandung, Indonesia. I'm going deep into backend: how a request travels, how data is stored, and what happens when a step fails.
 
 **[See my portfolio](https://billysakha.vercel.app)** or find me on [LinkedIn](https://www.linkedin.com/in/billysakha) and [Instagram](https://instagram.com/billysakha._).
 
